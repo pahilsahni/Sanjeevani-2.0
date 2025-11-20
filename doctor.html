@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sanjeevani</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div><h1>Sanjeevani</h1><div style="color:var(--muted)">Doctor Dashboard</div></div>
+      </div>
+      <div class="header-actions">
+        <div class="user-chip"><div class="avatar">D</div><div id="user-name">Dr. Name</div></div>
+        <button id="logout-btn" class="btn btn-ghost">Logout</button>
+      </div>
+    </header>
+
+    <div class="grid-layout">
+      <aside class="sidebar card">
+        <div class="section-title">Navigation</div>
+        <a href="doctor.html" class="active">📊 Dashboard <small>Home</small></a>
+        <a href="records.html">📁 Records</a>
+        <a href="analysis.html">🤖 AI Analysis</a>
+        <a href="index.html">🏠 Landing</a>
+      </aside>
+
+      <main>
+        <div class="page-title">
+          <h3>Appointments</h3>
+          <div class="helper">Upcoming & pending requests</div>
+        </div>
+
+        <div class="card table-wrap">
+          <table id="doctor-appt-table">
+            <thead>
+              <tr><th>Patient</th><th>Date</th><th>Reason</th><th>Status</th><th>Action</th></tr><th><a href="WEB_UIKITS.html">Call</a></th>
+            </thead>
+            <tbody>
+              <!-- Rendered by your JS (renderDoctorTable) -->
+            </tbody>
+          </table>
+        </div>
+
+        <section style="margin-top:18px" class="grid-2">
+          <div class="card">
+            <h4>Today's summary</h4>
+            <p class="helper">Quick snapshot of workload and messages.</p>
+          </div>
+
+          <aside class="card">
+            <h4>Clinic load</h4>
+            <div class="helper">Real-time occupancy</div>
+            <div style="margin-top:12px">
+              <div style="margin-bottom:8px"><strong>Overall</strong></div>
+              <div style="height:10px;background:rgba(255,255,255,0.04);border-radius:8px;overflow:hidden">
+                <div style="width:64%;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2))"></div>
+              </div>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">© <span id="year2"></span> TeleMed Pro</footer>
+  </div>
+
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

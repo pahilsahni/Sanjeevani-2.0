@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Patients</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div style="display:flex; justify-content:space-between; padding: 20px 0;">
+            <h2>My Patients</h2>
+            <button id="logout-btn" class="btn-outline" style="width:auto; padding:8px 20px;">Logout</button>
+        </div>
+        <div class="grid-layout">
+            <div class="sidebar">
+                <a href="doctor.html">📊 Dashboard</a>
+                <a href="doctor-patients.html" class="active">👥 My Patients</a>
+                <a href="doctor-settings.html">⚙️ Settings</a>
+                <a href="map.html">🗺️ Resource Grid</a> </div>
+            <div class="main-content">
+                <div class="card">
+                    <h3>Patient Directory</h3>
+                    <input type="text" placeholder="🔍 Search patient name..." style="margin-bottom: 20px;">
+                    
+                    <table>
+                        <thead><tr><th>Name</th><th>Age</th><th>Condition</th><th>Last Visit</th><th>Action</th></tr></thead>
+                        <tbody>
+                            <tr>
+                                <td>John Doe</td>
+                                <td>34</td>
+                                <td>Migraine</td>
+                                <td>Oct 24, 2025</td>
+                                <td><button class="btn-outline" style="padding:5px 10px; width:auto; font-size:0.8rem;">View History</button></td>
+                            </tr>
+                            <tr>
+                                <td>Alice Smith</td>
+                                <td>29</td>
+                                <td>Routine Checkup</td>
+                                <td>Nov 12, 2025</td>
+                                <td><button class="btn-outline" style="padding:5px 10px; width:auto; font-size:0.8rem;">View History</button></td>
+                            </tr>
+                            <tr>
+                                <td>Robert Brown</td>
+                                <td>52</td>
+                                <td>Hypertension</td>
+                                <td>Nov 18, 2025</td>
+                                <td><button class="btn-outline" style="padding:5px 10px; width:auto; font-size:0.8rem;">View History</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

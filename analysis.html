@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sanjeevani</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="logo">S</div><div><h1>Sanjeevani</h1><div style="color:var(--muted)"></div></div></div>
+      <div class="header-actions"><div class="user-chip"><div class="avatar">P</div><div id="user-name">Patient</div></div><button id="logout-btn" class="btn btn-ghost">Logout</button></div>
+    </header>
+
+    <div class="grid-layout">
+      <aside class="sidebar card">
+        <div class="section-title">Tools</div>
+        <a href="patient.html">🏠 Overview</a>
+        <a href="analysis.html" class="active">🤖 AI Analysis</a>
+        <a href="records.html">📁 Records</a>
+        <a href="map.html">🗺️ Network Map</a>
+      </aside>
+
+      <main>
+        <div class="page-title">
+          <h3>Symptom Analyzer</h3>
+          <div class="helper">Upload a medical report or describe symptoms for an AI assessment.</div>
+        </div>
+
+        <div class="card">
+          <div class="upload-area" id="upload-area" style="border: 2px dashed #334155; padding: 30px; text-align: center; border-radius: 12px; cursor: pointer; transition: all 0.2s;">
+            <p style="font-weight:700; font-size: 1.1rem; margin-bottom: 5px;">📄 Click or Drag to Upload Report</p>
+            <p class="helper" style="margin:0">Supports PDF, JPG, PNG</p>
+            <input type="file" style="display:none" id="file-input">
+          </div>
+
+          <label class="helper" style="margin-top:20px; display:block;">Describe symptoms (optional)</label>
+          <textarea rows="4" class="input" id="symptoms" placeholder="e.g. I have had a high fever and dry cough for 2 days..."></textarea>
+
+          <div style="display:flex;gap:12px; margin-top:15px;">
+            <button id="analyze-btn" class="btn btn-primary">Run Analysis</button>
+            <button class="btn btn-outline">Clear</button>
+          </div>
+
+          <div id="result-box" class="ai-result" style="margin-top:25px; display:none; background: rgba(56, 189, 248, 0.1); border: 1px solid #38bdf8; padding: 20px; border-radius: 12px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">
+              <h4 style="margin:0; color: #38bdf8;">AI Assessment Result</h4>
+              <div style="font-size:0.9rem;">Confidence: <strong id="confidence-score" style="color:#22c55e; font-size:1.1rem;">-</strong></div>
+            </div>
+            
+            <div id="ai-output-text" style="line-height: 1.6;"></div>
+
+            <div style="margin-top:15px; font-size: 0.85rem; color: var(--muted); font-style: italic;">
+              * Disclaimer: This is an AI-generated summary and does not replace professional medical advice.
+            </div>
+          </div>
+        </div>
+
+        <section style="margin-top:18px" class="card map-card">
+            <h4>Local Resources</h4>
+            <div id="map" style="height: 300px; border-radius: 8px; margin-top:10px;"></div>
+        </section>
+
+      </main>
+    </div>
+
+    <footer class="footer">© <span id="year4"></span>Sanjeevani</footer>
+  </div>
+
+  <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

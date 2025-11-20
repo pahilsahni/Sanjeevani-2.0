@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Patient Overview — TeleMed Pro</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>Sanjeevani</h1>
+          <div style="font-size:0.85rem;color:var(--muted)">Patient Portal</div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="user-chip"><div class="avatar">P</div><div id="user-name">Patient</div></div>
+        <button id="logout-btn" class="btn btn-ghost">Logout</button>
+      </div>
+    </header>
+
+    <div class="grid-layout">
+      <aside class="sidebar card">
+        <div class="section-title">Quick</div>
+        <a href="patient.html" class="active">🏠 Overview</a>
+        <a href="analysis.html">🤖 AI Analysis</a>
+        <a href="records.html">📁 Records</a>
+        <a href="index.html">🏠 Landing</a>
+      </aside>
+
+      <main>
+        <div class="page-title">
+          <h3>Welcome back</h3>
+          <div class="helper">Your recent activity & quick actions</div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4>Book appointment</h4>
+            <p class="helper">Select a doctor and preferred slot.</p>
+            <div style="margin-top:10px">
+              <input id="doc-search-input" class="input" placeholder="Search doctors (e.g. House)">
+              <button id="find-doc-btn" class="btn btn-primary">Find doctors</button>
+            </div>
+            
+            <div id="doc-search-results" style="margin-top:15px; display:flex; flex-direction:column; gap:10px;"></div>
+          </div>
+
+          <aside class="card">
+            <h4>Your Records</h4>
+            <div id="records-list" style="margin-top:10px">
+              <div class="records-empty">Loading records...</div>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <footer class="footer">© <span id="year3"></span> TeleMed Pro</footer>
+  </div>
+
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

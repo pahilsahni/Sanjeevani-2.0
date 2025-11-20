@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Records</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="logo">S</div><div><h1>Sanjeevani</h1><div style="color:var(--muted)">Records</div></div></div>
+      <div class="header-actions"><div class="user-chip"><div class="avatar">P</div><div id="user-name">Patient</div></div><button id="logout-btn" class="btn btn-ghost">Logout</button></div>
+    </header>
+
+    <div class="grid-layout">
+      <aside class="sidebar card">
+        <div class="section-title">Manage</div>
+        <a href="records.html" class="active">📁 My Records</a>
+        <a href="analysis.html">🤖 AI</a>
+      </aside>
+
+      <main>
+        <div class="page-title">
+          <h3>Medical Records</h3>
+          <div class="helper">Secure list of your reports</div>
+        </div>
+
+        <div class="card" id="record-cards">
+          <div id="records-list">
+            <!-- Populated by your JS; elements use same structure as before -->
+            <div class="records-empty">Loading...</div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="footer">© <span id="year5"></span> TeleMed Pro</footer>
+  </div>
+
+  <script>document.getElementById('year5').textContent = new Date().getFullYear();</script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

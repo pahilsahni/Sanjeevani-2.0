@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>Sanjeevani<small style="color:var(--muted);font-weight:600"></small></h1>
+          <div style="font-size:0.85rem;color:var(--muted)">Connected healthcare for everyone</div>
+        </div>
+      </div>
+      
+      </header>
+
+    <main>
+      <section class="hero card">
+        <div class="left">
+          <h2>Smarter, faster care — at your fingertips</h2>
+          <p>TeleMed Pro connects patients & doctors with powerful AI-assisted tools and seamless teleconsultations.</p>
+
+          <div class="cta-row">
+            <a href="login.html" class="btn btn-primary">Get Started</a>
+            <a href="register.html" class="btn btn-outline">Create Account</a>
+          </div>
+
+          <div style="margin-top:18px;color:var(--muted)">Trusted by clinics & hospitals. Secure & compliant.</div>
+        </div>
+
+        <div class="visual">
+          <svg width="240" height="150" viewBox="0 0 240 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="8" width="224" height="134" rx="12" fill="url(#g)"/>
+            <g opacity="0.9" fill="white">
+              <circle cx="60" cy="70" r="16" fill="white" opacity="0.95"/>
+              <rect x="90" y="52" width="120" height="36" rx="6" opacity="0.06"/>
+              <rect x="96" y="64" width="108" height="12" rx="4" opacity="0.12"/>
+            </g>
+            <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3b82f6" stop-opacity="0.06"/>
+              <stop offset="1" stop-color="#06b6d4" stop-opacity="0.03"/>
+            </linearGradient></defs>
+          </svg>
+        </div>
+      </section>
+
+      <section style="margin-top:20px" class="grid-2">
+        <div class="card">
+          <h3 style="margin-bottom:12px">How it works</h3>
+          <p class="helper">Create an account, book appointments or join as a doctor. Use AI for initial symptom analysis and keep secure medical records.</p>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px">
+            <div class="card" style="padding:12px;font-size:0.95rem">🏥 Teleconsult</div>
+            <div class="card" style="padding:12px;font-size:0.95rem">⚕️ e-Prescriptions</div>
+            <div class="card" style="padding:12px;font-size:0.95rem">📁 Records</div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h4 style="margin-bottom:8px">Quick links</h4>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+            <a href="patient.html" class="btn btn-ghost">Patient Portal</a>
+            <a href="doctor.html" class="btn btn-ghost">Doctor Dashboard</a>
+            <a href="analysis.html" class="btn btn-ghost">AI Analysis</a>
+          </div>
+        </aside>
+      </section>
+
+      <footer class="footer">© <span id="year"></span> TeleMed Pro — Built with care</footer>
+    </main>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

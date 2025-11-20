@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Register — TeleMed Pro</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>Sanjeevani</h1>
+          <div style="font-size:0.85rem;color:var(--muted)">Create a free account</div>
+        </div>
+      </div>
+      <div></div>
+    </header>
+
+    <main>
+      <div class="card form" style="max-width:760px;margin:0 auto">
+        <h3 style="margin-bottom:8px">Create account</h3>
+        <p class="helper">Choose your role and begin.</p>
+
+        <div class="form-row">
+          <div class="col">
+            <label class="helper">Full name</label>
+            <input class="input" id="fullname" placeholder="Your name">
+          </div>
+          <div class="col">
+            <label class="helper">Role</label>
+            <select class="input" id="role">
+              <option value="patient">Patient</option>
+              <option value="doctor">Doctor</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="helper">Email</label>
+        <input class="input" id="email" type="email" placeholder="you@domain.com">
+
+        <label class="helper">Password</label>
+        <input class="input" id="password" type="password" placeholder="Password">
+
+        <div style="display:flex;gap:12px;margin-top:8px">
+          <button id="register-btn" class="btn btn-primary" style="flex:1">Create account</button>
+          <a href="login.html" class="btn btn-ghost" style="flex:1">Already have account?</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
